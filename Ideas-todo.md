@@ -1,5 +1,3 @@
-# Ideas todo
-
 ## Fetch test examples directly from page
 
 Description can be fetched currently by curl, but test examples require headless browser
