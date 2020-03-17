@@ -2,6 +2,10 @@
 
 Description can be fetched currently by curl, but test examples require headless browser
 
+## Add dependencies from codewars
+
+mostly for tests: https://github.com/Codewars/codewars.com/wiki/Language-Ruby#packages
+
 ## Missing test methods
 
 I did not see them but they are mentioned: https://github.com/Codewars/codewars.com/wiki/Codewars-Ruby-Test-Framework
